@@ -19,9 +19,9 @@ function App() {
             name: session.name,
             position: session.position,
           })
-        }
+        }   
       })
-      .catch(() => {
+      .catch(() => { 
         if (active) setStaff(null)
       })
       .finally(() => {
